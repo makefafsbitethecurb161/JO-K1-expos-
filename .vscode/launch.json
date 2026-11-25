@@ -5,10 +5,11 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "editor-browser",
+            "name": "Launch Chrome",
             "request": "launch",
-            "name": "Open index.html",
-            "url": "file:///e%3A/Justin/SIO1/app%20de%20codage/webdev/JO-K1-expos%C3%A9/index.html"
+            "type": "chrome",
+            "url": "http://localhost:8000",
+            "webRoot": "${workspaceFolder}"
         }
     ]
 }
